@@ -1,0 +1,13 @@
+CAR STUDIO • iPhone app and widget extension
+
+This package contains source and a Mac exporter. There is no signed binary inside.
+
+For personal testing, open CarStudio.xcodeproj in Xcode on a Mac. Select your signing team for the app and its widget, choose the connected iPhone and press Run. See README.md for the bundle ID and setup.
+
+For distribution with an Apple Developer Program team, first sign in through Xcode and register a unique App ID and its matching .Widget ID. For a registered-device export, register the test iPhone in the same team. For TestFlight, create a matching app record in App Store Connect.
+
+Run ./verify-mac.sh on the Mac. Resolve any build or signing errors before release. In Terminal, run bash Export-iPhone.command from this folder. Provide your team ID and bundle ID, then choose a registered-device export or App Store Connect export. The command asks Xcode for automatic provisioning, exports locally under Downloads and checks the signatures of the app and widget. It does not upload builds or invite testers. Never share a password or private signing key in chat.
+
+The app installs its WidgetKit extension together with the app. Long-press the Home Screen and use Edit, Add Widget, Car Studio. The backend for trip sharing needs the optional App Group setup described in README.md.
+
+The CarPlay audio entitlement is separate and disabled until approval. No CarPlay browser or media dashboard override is included.

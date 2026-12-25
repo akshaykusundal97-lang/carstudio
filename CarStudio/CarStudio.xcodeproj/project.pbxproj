@@ -1,0 +1,690 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 56;
+objects = {
+3DF2EA93BE31810179360ADE = {
+isa = PBXFileReference;
+path = "Config/Studio.xcconfig";
+lastKnownFileType = "text.xcconfig";
+sourceTree = "<group>";
+};
+66B6A810736DB0062DE59F4A = {
+isa = PBXFileReference;
+explicitFileType = "wrapper.application";
+includeInIndex = 0;
+path = "CarStudio.app";
+sourceTree = "BUILT_PRODUCTS_DIR";
+};
+1D17EC5C6268930043520CF3 = {
+isa = PBXFileReference;
+explicitFileType = "wrapper.app-extension";
+includeInIndex = 0;
+path = "CarStudioWidget.appex";
+sourceTree = "BUILT_PRODUCTS_DIR";
+};
+BCA14BC07A776BDD0C854422 = {
+isa = PBXFileReference;
+explicitFileType = "wrapper.cfbundle";
+includeInIndex = 0;
+path = "CarStudioTests.xctest";
+sourceTree = "BUILT_PRODUCTS_DIR";
+};
+6FB7535B08511CC1A6CEA23A = {
+isa = PBXFileReference;
+explicitFileType = "wrapper.cfbundle";
+includeInIndex = 0;
+path = "CarStudioUITests.xctest";
+sourceTree = "BUILT_PRODUCTS_DIR";
+};
+0A3E27B8CA818264D75C8D81 = {
+isa = PBXGroup;
+children = (66B6A810736DB0062DE59F4A,1D17EC5C6268930043520CF3,BCA14BC07A776BDD0C854422,6FB7535B08511CC1A6CEA23A,);
+name = Products;
+sourceTree = "<group>";
+};
+D9F1E549C1F637410729246E = {
+isa = PBXFileReference;
+path = "Config/Audio.entitlements";
+lastKnownFileType = "text.plist.entitlements";
+sourceTree = "<group>";
+};
+7173A76FBD68B309C4AC558F = {
+isa = PBXFileReference;
+path = "Config/CarPlay.plist";
+lastKnownFileType = "text.plist.xml";
+sourceTree = "<group>";
+};
+AE4950D820F292B978219E9A = {
+isa = PBXFileReference;
+path = "Config/Group.entitlements";
+lastKnownFileType = "text.plist.entitlements";
+sourceTree = "<group>";
+};
+6AE27F664CD0832AD1AAA396 = {
+isa = PBXFileReference;
+path = "Config/Info.plist";
+lastKnownFileType = "text.plist.xml";
+sourceTree = "<group>";
+};
+B1E9993FC291704C083E60B5 = {
+isa = PBXFileReference;
+path = "Config/Widget.plist";
+lastKnownFileType = "text.plist.xml";
+sourceTree = "<group>";
+};
+66E27E014BE209D2D2ECB5E8 = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+SWIFT_VERSION = "6.0";
+SDKROOT = iphoneos;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+MARKETING_VERSION = "1.0";
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+TARGETED_DEVICE_FAMILY = 1;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SUPPORTS_MACCATALYST = NO;
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(STUDIO_FEATURES) DEBUG";
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+DEBUG_INFORMATION_FORMAT = dwarf;
+ENABLE_TESTABILITY = YES;
+ONLY_ACTIVE_ARCH = YES;
+};
+name = Debug;
+};
+013BC1CE54CA36A5EFDFAF74 = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+SWIFT_VERSION = "6.0";
+SDKROOT = iphoneos;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+MARKETING_VERSION = "1.0";
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+TARGETED_DEVICE_FAMILY = 1;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SUPPORTS_MACCATALYST = NO;
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) $(STUDIO_FEATURES)";
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+ENABLE_TESTABILITY = NO;
+ONLY_ACTIVE_ARCH = NO;
+};
+name = Release;
+};
+6FB5D6B6CC814DEDDE51D76C = {
+isa = XCConfigurationList;
+buildConfigurations = (66E27E014BE209D2D2ECB5E8,013BC1CE54CA36A5EFDFAF74,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+E811E2131520392010B4822F = {
+isa = PBXFileReference;
+path = "Core/Library.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+C14C0DFF15F34DEB75EBB2B5 = {
+isa = PBXBuildFile;
+fileRef = E811E2131520392010B4822F;
+};
+DA7CFD3E933F48008DF8B321 = {
+isa = PBXFileReference;
+path = "Core/StudioCore.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+B826DE6CCD86A52C7FABC63C = {
+isa = PBXBuildFile;
+fileRef = DA7CFD3E933F48008DF8B321;
+};
+AFEEAEF1C214D4B5D18CB64B = {
+isa = PBXFileReference;
+path = "App/CarStudioApp.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+7ED2899176906F1F92D5A3A1 = {
+isa = PBXBuildFile;
+fileRef = AFEEAEF1C214D4B5D18CB64B;
+};
+5CA1C588D953A9DD227A1D21 = {
+isa = PBXFileReference;
+path = "App/Shortcuts.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+FD32F8EB1264259D754E4DF5 = {
+isa = PBXBuildFile;
+fileRef = 5CA1C588D953A9DD227A1D21;
+};
+154AC8DC46AD78E18DD65547 = {
+isa = PBXFileReference;
+path = "Features/Browser.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+D1288FA68994178BE8A0DB63 = {
+isa = PBXBuildFile;
+fileRef = 154AC8DC46AD78E18DD65547;
+};
+DF61228A33E4C57260AFA316 = {
+isa = PBXFileReference;
+path = "Features/Dashboard.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+972EDB061E5A749674BA8A88 = {
+isa = PBXBuildFile;
+fileRef = DF61228A33E4C57260AFA316;
+};
+0B0F3880E2B537EA0A6BE8D4 = {
+isa = PBXFileReference;
+path = "Features/Navigation.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+6BE03838546267E7A3D5ECCD = {
+isa = PBXBuildFile;
+fileRef = 0B0F3880E2B537EA0A6BE8D4;
+};
+BB4F41FE2F7DB5F2F6DF4EB9 = {
+isa = PBXFileReference;
+path = "Features/Player.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+9EDCE0C66B0C12198A347147 = {
+isa = PBXBuildFile;
+fileRef = BB4F41FE2F7DB5F2F6DF4EB9;
+};
+3B06A44FB0A0EC170647B594 = {
+isa = PBXFileReference;
+path = "Features/Settings.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+6EFD8B18EF7087D117035E9F = {
+isa = PBXBuildFile;
+fileRef = 3B06A44FB0A0EC170647B594;
+};
+5E56D2BDE977B1F6C9242D79 = {
+isa = PBXFileReference;
+path = "Features/Video.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+399E50F6EF8994DDC9355DAB = {
+isa = PBXBuildFile;
+fileRef = 5E56D2BDE977B1F6C9242D79;
+};
+CC9D58239DE169D273B0E382 = {
+isa = PBXFileReference;
+path = "Services/Audio.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+C25B4B729C04A4653BD77DD7 = {
+isa = PBXBuildFile;
+fileRef = CC9D58239DE169D273B0E382;
+};
+1E305705F6166E0E923F1654 = {
+isa = PBXFileReference;
+path = "Services/Drive.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+86D11E1C58DE1C54D3B8AA9E = {
+isa = PBXBuildFile;
+fileRef = 1E305705F6166E0E923F1654;
+};
+CF8EE26087F684A3B14CDE9E = {
+isa = PBXFileReference;
+path = "Services/Routes.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+52CAA9E95A9E372F686A6CD4 = {
+isa = PBXBuildFile;
+fileRef = CF8EE26087F684A3B14CDE9E;
+};
+049912B113AA473639FE22C7 = {
+isa = PBXFileReference;
+path = "CarPlay/CarPlayScene.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+D155775CC8BB7715F18DD3F3 = {
+isa = PBXBuildFile;
+fileRef = 049912B113AA473639FE22C7;
+};
+28DCF63E1EB5F53BA96138B3 = {
+isa = PBXFileReference;
+path = "Resources/Assets.xcassets";
+lastKnownFileType = "folder.assetcatalog";
+sourceTree = "<group>";
+};
+A6B254F43BBFF472FF96C8F8 = {
+isa = PBXBuildFile;
+fileRef = 28DCF63E1EB5F53BA96138B3;
+};
+5F2C0BAFF5ECE16FF3ADD729 = {
+isa = PBXFileReference;
+path = "Resources/PrivacyInfo.xcprivacy";
+lastKnownFileType = "text.xml";
+sourceTree = "<group>";
+};
+A360423FB85F2C89F3538AD4 = {
+isa = PBXBuildFile;
+fileRef = 5F2C0BAFF5ECE16FF3ADD729;
+};
+DE5EE0876F360E797D806DD9 = {
+isa = PBXFileReference;
+path = "Resources/Localizable.xcstrings";
+lastKnownFileType = "text.json.xcstrings";
+sourceTree = "<group>";
+};
+A5CCB060F3FC3DB74B939EC1 = {
+isa = PBXBuildFile;
+fileRef = DE5EE0876F360E797D806DD9;
+};
+21A224EA8BE0C63DB18C78D0 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (C14C0DFF15F34DEB75EBB2B5,B826DE6CCD86A52C7FABC63C,7ED2899176906F1F92D5A3A1,FD32F8EB1264259D754E4DF5,D1288FA68994178BE8A0DB63,972EDB061E5A749674BA8A88,6BE03838546267E7A3D5ECCD,9EDCE0C66B0C12198A347147,6EFD8B18EF7087D117035E9F,399E50F6EF8994DDC9355DAB,C25B4B729C04A4653BD77DD7,86D11E1C58DE1C54D3B8AA9E,52CAA9E95A9E372F686A6CD4,D155775CC8BB7715F18DD3F3,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+A8F33E934604DBE330843C0E = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+761B524A9D8E61C1499C04A8 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (A6B254F43BBFF472FF96C8F8,A360423FB85F2C89F3538AD4,A5CCB060F3FC3DB74B939EC1,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+8A1EED22144C3F04485A69EE = {
+isa = PBXBuildFile;
+fileRef = 1D17EC5C6268930043520CF3;
+settings = {
+ATTRIBUTES = (RemoveHeadersOnCopy,);
+};
+};
+87CFF87EBE5B368BD1A8D801 = {
+isa = PBXCopyFilesBuildPhase;
+buildActionMask = 2147483647;
+files = (8A1EED22144C3F04485A69EE,);
+runOnlyForDeploymentPostprocessing = 0;
+dstPath = "";
+dstSubfolderSpec = 13;
+name = "Embed App Extensions";
+};
+F81C93CB87E7647A8B00CB84 = {
+isa = PBXContainerItemProxy;
+containerPortal = 244210E48437B6556980A702;
+proxyType = 1;
+remoteGlobalIDString = 9E999243D5B6F85C99B48745;
+remoteInfo = CarStudioWidget;
+};
+18772CD7A08B122C0392B261 = {
+isa = PBXTargetDependency;
+target = 9E999243D5B6F85C99B48745;
+targetProxy = F81C93CB87E7647A8B00CB84;
+};
+FBB985E77965A623B1961BC7 = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID)";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+INFOPLIST_FILE = "$(STUDIO_APP_INFO)";
+CODE_SIGN_ENTITLEMENTS = "$(STUDIO_APP_RIGHTS)";
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+GENERATE_INFOPLIST_FILE = NO;
+};
+name = Debug;
+};
+BD4A39ADEE1A0E6895E884D7 = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID)";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+INFOPLIST_FILE = "$(STUDIO_APP_INFO)";
+CODE_SIGN_ENTITLEMENTS = "$(STUDIO_APP_RIGHTS)";
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+GENERATE_INFOPLIST_FILE = NO;
+};
+name = Release;
+};
+E76F42FED893A8B464A6E752 = {
+isa = XCConfigurationList;
+buildConfigurations = (FBB985E77965A623B1961BC7,BD4A39ADEE1A0E6895E884D7,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+21375BEC47B0C6D46FB2D91D = {
+isa = PBXNativeTarget;
+buildConfigurationList = E76F42FED893A8B464A6E752;
+buildPhases = (21A224EA8BE0C63DB18C78D0,A8F33E934604DBE330843C0E,761B524A9D8E61C1499C04A8,87CFF87EBE5B368BD1A8D801,);
+buildRules = ();
+dependencies = (18772CD7A08B122C0392B261,);
+name = CarStudio;
+productName = CarStudio;
+productReference = 66B6A810736DB0062DE59F4A;
+productType = "com.apple.product-type.application";
+};
+5E1AE8C9E20DC02C1167ED72 = {
+isa = PBXFileReference;
+path = "Widget/CarStudioWidget.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+E932D32FAE0ED32EE25FA74B = {
+isa = PBXBuildFile;
+fileRef = 5E1AE8C9E20DC02C1167ED72;
+};
+448C62405BAC7354B43C805E = {
+isa = PBXFileReference;
+path = "Widget/PrivacyInfo.xcprivacy";
+lastKnownFileType = "text.xml";
+sourceTree = "<group>";
+};
+CED1412663910AA34A67EF04 = {
+isa = PBXBuildFile;
+fileRef = 448C62405BAC7354B43C805E;
+};
+B3A1308B6653BFCECE900F6D = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (E932D32FAE0ED32EE25FA74B,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+75384356F36E8168B66A09B4 = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+249FFE89ADA5178F7B58D70C = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (CED1412663910AA34A67EF04,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+C6CB16B9608BA9042CA035FF = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID).Widget";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+INFOPLIST_FILE = "Config/Widget.plist";
+CODE_SIGN_ENTITLEMENTS = "$(STUDIO_WIDGET_RIGHTS)";
+APPLICATION_EXTENSION_API_ONLY = YES;
+SKIP_INSTALL = YES;
+};
+name = Debug;
+};
+F946C1BA933B9DA49235D51A = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID).Widget";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+INFOPLIST_FILE = "Config/Widget.plist";
+CODE_SIGN_ENTITLEMENTS = "$(STUDIO_WIDGET_RIGHTS)";
+APPLICATION_EXTENSION_API_ONLY = YES;
+SKIP_INSTALL = YES;
+};
+name = Release;
+};
+5472947B649688100713A6DD = {
+isa = XCConfigurationList;
+buildConfigurations = (C6CB16B9608BA9042CA035FF,F946C1BA933B9DA49235D51A,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+9E999243D5B6F85C99B48745 = {
+isa = PBXNativeTarget;
+buildConfigurationList = 5472947B649688100713A6DD;
+buildPhases = (B3A1308B6653BFCECE900F6D,75384356F36E8168B66A09B4,249FFE89ADA5178F7B58D70C,);
+buildRules = ();
+dependencies = ();
+name = CarStudioWidget;
+productName = CarStudioWidget;
+productReference = 1D17EC5C6268930043520CF3;
+productType = "com.apple.product-type.app-extension";
+};
+DFDADA5F2E827D691140CF5C = {
+isa = PBXFileReference;
+path = "Tests/IntegrationTests.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+3504E560F3A6450C07F51E92 = {
+isa = PBXBuildFile;
+fileRef = DFDADA5F2E827D691140CF5C;
+};
+5EAB2C17B854380F2837BAC7 = {
+isa = PBXFileReference;
+path = "Tests/StudioCoreTests.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+F250EF5330106B2A796BA36F = {
+isa = PBXBuildFile;
+fileRef = 5EAB2C17B854380F2837BAC7;
+};
+BD8FD16FD339F69AD6177FDB = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (3504E560F3A6450C07F51E92,F250EF5330106B2A796BA36F,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+74ABC28F38EA49FCDDDE35FF = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+FF094FBC5342212F04710DA8 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+1CF34E48542D412A6087A6EA = {
+isa = PBXContainerItemProxy;
+containerPortal = 244210E48437B6556980A702;
+proxyType = 1;
+remoteGlobalIDString = 21375BEC47B0C6D46FB2D91D;
+remoteInfo = CarStudio;
+};
+A413AF575FE5A139736E490B = {
+isa = PBXTargetDependency;
+target = 21375BEC47B0C6D46FB2D91D;
+targetProxy = 1CF34E48542D412A6087A6EA;
+};
+BA16C814346A0A00425701F4 = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID).Tests";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+GENERATE_INFOPLIST_FILE = YES;
+TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CarStudio.app/CarStudio";
+BUNDLE_LOADER = "$(TEST_HOST)";
+};
+name = Debug;
+};
+125188630BA2F0298C591C01 = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID).Tests";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+GENERATE_INFOPLIST_FILE = YES;
+TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CarStudio.app/CarStudio";
+BUNDLE_LOADER = "$(TEST_HOST)";
+};
+name = Release;
+};
+5C803DE7177BA77F506321E9 = {
+isa = XCConfigurationList;
+buildConfigurations = (BA16C814346A0A00425701F4,125188630BA2F0298C591C01,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+A09BE6BACB2042950721CDF3 = {
+isa = PBXNativeTarget;
+buildConfigurationList = 5C803DE7177BA77F506321E9;
+buildPhases = (BD8FD16FD339F69AD6177FDB,74ABC28F38EA49FCDDDE35FF,FF094FBC5342212F04710DA8,);
+buildRules = ();
+dependencies = (A413AF575FE5A139736E490B,);
+name = CarStudioTests;
+productName = CarStudioTests;
+productReference = BCA14BC07A776BDD0C854422;
+productType = "com.apple.product-type.bundle.unit-test";
+};
+8890C1F48B1688A5E68E300E = {
+isa = PBXFileReference;
+path = "UITests/DashboardTests.swift";
+lastKnownFileType = "sourcecode.swift";
+sourceTree = "<group>";
+};
+7D4BAB4709A3BF529FECC7D7 = {
+isa = PBXBuildFile;
+fileRef = 8890C1F48B1688A5E68E300E;
+};
+348F79DD7176C596C4FF0A71 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (7D4BAB4709A3BF529FECC7D7,);
+runOnlyForDeploymentPostprocessing = 0;
+};
+11A0AFDF3130544C5220987B = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+9F1695F6686F201444379E38 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+1F7EB77765548F582A1325A6 = {
+isa = PBXContainerItemProxy;
+containerPortal = 244210E48437B6556980A702;
+proxyType = 1;
+remoteGlobalIDString = 21375BEC47B0C6D46FB2D91D;
+remoteInfo = CarStudio;
+};
+20EDBCB1FF3400A905BED600 = {
+isa = PBXTargetDependency;
+target = 21375BEC47B0C6D46FB2D91D;
+targetProxy = 1F7EB77765548F582A1325A6;
+};
+843413B8CD859FF4E611101D = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID).UITests";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+GENERATE_INFOPLIST_FILE = YES;
+TEST_TARGET_NAME = CarStudio;
+};
+name = Debug;
+};
+EEB4DF60EB5F2AD361F004EA = {
+isa = XCBuildConfiguration;
+baseConfigurationReference = 3DF2EA93BE31810179360ADE;
+buildSettings = {
+PRODUCT_BUNDLE_IDENTIFIER = "$(STUDIO_ID).UITests";
+PRODUCT_NAME = "$(TARGET_NAME)";
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks @loader_path/Frameworks";
+GENERATE_INFOPLIST_FILE = YES;
+TEST_TARGET_NAME = CarStudio;
+};
+name = Release;
+};
+D583310F938A1093DFDD66F9 = {
+isa = XCConfigurationList;
+buildConfigurations = (843413B8CD859FF4E611101D,EEB4DF60EB5F2AD361F004EA,);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+1C32AED3B37D715AC9CC8E26 = {
+isa = PBXNativeTarget;
+buildConfigurationList = D583310F938A1093DFDD66F9;
+buildPhases = (348F79DD7176C596C4FF0A71,11A0AFDF3130544C5220987B,9F1695F6686F201444379E38,);
+buildRules = ();
+dependencies = (20EDBCB1FF3400A905BED600,);
+name = CarStudioUITests;
+productName = CarStudioUITests;
+productReference = 6FB7535B08511CC1A6CEA23A;
+productType = "com.apple.product-type.bundle.ui-testing";
+};
+AD936FCBED631FA67E05C3EA = {
+isa = PBXGroup;
+children = (3DF2EA93BE31810179360ADE,0A3E27B8CA818264D75C8D81,D9F1E549C1F637410729246E,7173A76FBD68B309C4AC558F,AE4950D820F292B978219E9A,6AE27F664CD0832AD1AAA396,B1E9993FC291704C083E60B5,E811E2131520392010B4822F,DA7CFD3E933F48008DF8B321,AFEEAEF1C214D4B5D18CB64B,5CA1C588D953A9DD227A1D21,154AC8DC46AD78E18DD65547,DF61228A33E4C57260AFA316,0B0F3880E2B537EA0A6BE8D4,BB4F41FE2F7DB5F2F6DF4EB9,3B06A44FB0A0EC170647B594,5E56D2BDE977B1F6C9242D79,CC9D58239DE169D273B0E382,1E305705F6166E0E923F1654,CF8EE26087F684A3B14CDE9E,049912B113AA473639FE22C7,28DCF63E1EB5F53BA96138B3,5F2C0BAFF5ECE16FF3ADD729,DE5EE0876F360E797D806DD9,5E1AE8C9E20DC02C1167ED72,448C62405BAC7354B43C805E,DFDADA5F2E827D691140CF5C,5EAB2C17B854380F2837BAC7,8890C1F48B1688A5E68E300E,);
+sourceTree = "<group>";
+};
+244210E48437B6556980A702 = {
+isa = PBXProject;
+attributes = {
+BuildIndependentTargetsInParallel = YES;
+LastUpgradeCheck = 1640;
+TargetAttributes = {
+21375BEC47B0C6D46FB2D91D = {
+CreatedOnToolsVersion = "16.4";
+};
+9E999243D5B6F85C99B48745 = {
+CreatedOnToolsVersion = "16.4";
+};
+A09BE6BACB2042950721CDF3 = {
+CreatedOnToolsVersion = "16.4";
+TestTargetID = 21375BEC47B0C6D46FB2D91D;
+};
+1C32AED3B37D715AC9CC8E26 = {
+CreatedOnToolsVersion = "16.4";
+TestTargetID = 21375BEC47B0C6D46FB2D91D;
+};
+};
+};
+buildConfigurationList = 6FB5D6B6CC814DEDDE51D76C;
+compatibilityVersion = "Xcode 14.0";
+developmentRegion = en;
+hasScannedForEncodings = 0;
+knownRegions = (en,Base,hi,mr,);
+mainGroup = AD936FCBED631FA67E05C3EA;
+productRefGroup = 0A3E27B8CA818264D75C8D81;
+projectDirPath = "";
+projectRoot = "";
+targets = (21375BEC47B0C6D46FB2D91D,9E999243D5B6F85C99B48745,A09BE6BACB2042950721CDF3,1C32AED3B37D715AC9CC8E26,);
+};
+};
+rootObject = 244210E48437B6556980A702;
+}

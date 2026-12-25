@@ -1,0 +1,7 @@
+STUDIO_ID = com.example.CarStudio
+YOUTUBE_API_KEY =
+STUDIO_APP_INFO = Config/Info.plist
+STUDIO_APP_RIGHTS =
+STUDIO_WIDGET_RIGHTS =
+STUDIO_FEATURES =
+#include? "Local.xcconfig"
